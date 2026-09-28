@@ -17,15 +17,6 @@ RAP100 walks you through the complete development process for a transactional Fi
 - Expose a RAP BO as an OData V4 service for SAP Fiori Elements
 - Test your app using the Fiori Elements preview in ADT
 
-## External Resource
-
-The full exercise content is available in the official SAP Samples repository:
-
-👉 [RAP100 – Build Fiori Apps with the ABAP RESTful Application Programming Model](https://github.com/SAP-samples/abap-platform-rap100)
-
->[!note]
->Please use the package ZCODEJAM_###_RAP100 instead of creating a new package as mentioned in exercise 1.1
-
 ## Prerequisites
 
 - Eclipse ADT (latest) installed
@@ -35,6 +26,15 @@ The full exercise content is available in the official SAP Samples repository:
 ## Difficulty
 
 **Beginner** – This exercise is optional and suited for participants who are new to RAP or want to refresh their foundational knowledge before tackling the advanced features.
+
+## External Resource
+
+The full exercise content is available in the official SAP Samples repository:
+
+👉 [RAP100 – Build Fiori Apps with the ABAP RESTful Application Programming Model](https://github.com/SAP-samples/abap-platform-rap100)
+
+>[!note]
+>Please use the package ZCODEJAM_###_RAP100 instead of creating a new package as mentioned in exercise 1.1
 
 ## Feedback
 
