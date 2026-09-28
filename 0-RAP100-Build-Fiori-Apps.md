@@ -23,6 +23,9 @@ The full exercise content is available in the official SAP Samples repository:
 
 👉 [RAP100 – Build Fiori Apps with the ABAP RESTful Application Programming Model](https://github.com/SAP-samples/abap-platform-rap100)
 
+>[note!]
+>Please use the package ZCODEJAM_###_RAP100 instead of creating a new package as mentioned in exercise 1.1
+
 ## Prerequisites
 
 - Eclipse ADT (latest) installed
