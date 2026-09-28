@@ -35,3 +35,7 @@ The full exercise content is available in the official SAP Samples repository:
 ## Difficulty
 
 **Beginner** – This exercise is optional and suited for participants who are new to RAP or want to refresh their foundational knowledge before tackling the advanced features.
+
+## Feedback
+
+- We appreciate your feedback. See [Tell Us what You Think](./../blob/main/README.md#tell-us-what-you-think).
