@@ -8,7 +8,7 @@ This is a guided introduction to building transactional SAP Fiori apps with the 
 
 RAP100 walks you through the complete development process for a transactional Fiori Elements app using RAP — from data modeling with CDS views to behavior definitions, projections, and UI service exposure.
 
->#### 💡 Development Effort: **M**  💡
+>#### 💡 Development Effort: **L**  💡
 
 ## Learning Objectives
 
