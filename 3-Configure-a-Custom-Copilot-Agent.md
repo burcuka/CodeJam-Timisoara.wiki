@@ -49,7 +49,7 @@ It tells Copilot things like:
  6. Press **Enter**. The connection is established.
  7. Open the Command Palette (Ctrl + Shift + P| Cmd + Shift + P).
  8. Type ```ABAP: Add Package as Package as Folder to Workspace...``` and select it. 
- 9. Type your package name `ZWORKSHOP_###_AGENT`. Press Enter.
+ 9. Type your package name `ZCODEJAM_###_AGENT`. Press Enter.
 10. Press Enter to confirm.
 11. If there is a warning next to your added package, then right-click on it and select **"Log On to Destination..."**.
 
@@ -84,8 +84,8 @@ Click the agent selector icon (</>) in the Copilot Chat again — your MyRAPAgen
 
     ## Rules
     - Always use the ADT MCP tools (`abap_generators-*`, `abap_creation-create_object`, `abap_activate-objects`, etc.) for all ABAP backend operations —     never generate ABAP code manually when an MCP tool can do it.
-    My group ID suffix is `###`. Use this suffix in all artifact names (e.g., `ZWORKSHOP_###_AGENT`, `ZAG_TRAVEL###`, `ZAG_R_TRAVEL###`).`
-    `- Package for all objects: `ZWORKSHOP_###_AGENT`.
+    My group ID suffix is `###`. Use this suffix in all artifact names (e.g., `ZCODEJAM_###_AGENT`, `ZAG_TRAVEL###`, `ZAG_R_TRAVEL###`).`
+    `- Package for all objects: `ZCODEJAM_###_AGENT`.
 ```
 
  3. Replace `###` with your participant number for your RAP Agent instructions. You can do this via the Copilot chat, by giving the prompt: `Change my suffix from '###' to 'insert_your_participant_number'`. MyRAPAgent### knows exactly the file to change and asks for your permission to do these changes. After clicking "Allow Once", the change will take place and can be seen as below (in this example the suffix is '046'). 
@@ -192,10 +192,10 @@ As you may have noticed, for simplicity reasons we added the rules for your RAP 
 
 Thus, you will be able to customize your Agent according to your needs and be able to let it do the recursive tasks for you. 
 
-For this task, inside your `ZWORKSHOP_###_AGENT` package, please create a subpackage named `ZWORKSHOP_###_AGENT_TripBO` and adjust your MD file, accordingly: 
+For this task, inside your `ZCODEJAM_###_AGENT` package, please create a subpackage named `ZCODEJAM_###_AGENT_TripBO` and adjust your MD file, accordingly: 
 <img width="974" height="671" alt="packagechanged" src="images/agent-package-changed.png" />
 
-Give the prompt `Create a RAP managed Trip Business Object with Table Entities.` Please choose "Trip" or another name for your artifacts to avoid the existing global names. Your RAP Agent will now create your second RAP Business Object at your package `ZWORKSHOP_###_AGENT_TripBO` subpackage with all the rules defined at the MD file as it below: 
+Give the prompt `Create a RAP managed Trip Business Object with Table Entities.` Please choose "Trip" or another name for your artifacts to avoid the existing global names. Your RAP Agent will now create your second RAP Business Object at your package `ZCODEJAM_###_AGENT_TripBO` subpackage with all the rules defined at the MD file as it below: 
 
 <img width="948" height="482" alt="newBOactivated" src="images/agent-new-bo-activated.png" />
 

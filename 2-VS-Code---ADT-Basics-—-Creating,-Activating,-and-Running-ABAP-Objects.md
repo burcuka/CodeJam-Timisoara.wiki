@@ -43,7 +43,7 @@ Every ABAP object type (CDS data definition, service definition, service binding
 >If you return after a break and find yourself logged out of the Steampunk instance, your session may have expired. Right-click the destination (if it was added as a folder) and select _Log On to Destination..._ to restore the connection.
 
 > [!IMPORTANT]  
-> All objects must be assigned to your development package (e.g. `ZWORKSHOP_###_VSC` — replace `###` with your participant number).
+> All objects must be assigned to your development package (e.g. `ZCODEJAM_###_VSC` — replace `###` with your participant number).
 
 1. Open the **Command Palette**:
    - Windows/Linux: `Ctrl+Shift+P` | macOS: `Cmd+Shift+P`
@@ -181,7 +181,7 @@ Ready to let GitHub Copilot generate a full RAP app for you? Continue with **[Ex
 >Generate a transactional SAP Fiori app for travel management using the ABAP RAP generator.
 >Use the following specification:
 >
->Package: ZWORKSHOP_###_VSC
+>Package: ZCODEJAM_###_VSC
 >Entity 1: Travel, based on the structure /DMO/TRAVEL_DATA
 >Entity 2: Booking, based on the structure /DMO/BOOKING_DATA (child of Travel)
 >Create Travel and Booking with Table Entities
