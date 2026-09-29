@@ -2,57 +2,15 @@
 
 ## Introduction
 
-The screenshots in this document have been taken using group ID **`000`** and system **`D22`**. We **do not recommend** using group ID **`000`**. 
-
-Please note that ADT dialogs and views, as well as Fiori UIs, may change in future releases.
-
-You've either already received user credentials from the SAP event team (see the note _About Login Details_ below), **or** you've created an account on the SAP BTP ABAP environment Trial.
-
-Now, let's get started!
+As the ABAP environment is used by many people, we've defined a naming pattern for each artefact you are going to create to make sure it doesn't conflict with other ones. 
+  
+For this, you'll find the placeholder **`###`** used in object names that must be replaced with the group ID of your choice during the exercises.
 
 > [!NOTE]  
 > **About Login Details**:    
-> Participants of SAP-led events (e.g. **ABAP Developer Day** or **SAP CodeJam**) will receive logon details - i.e. system information and user credentials - to a dedicated ABAP system from the SAP team via e-mail prior to the event or during the respective event.
+> Participants of SAP-led events (e.g. **ABAP Developer Day** or **SAP CodeJam**) will receive logon details - i.e. system information and user credentials - to a dedicated ABAP system from the SAP team via handout prior to the event.
 > Please inform the workshop instructor if you haven't received your login details.
 
-
-- [Group ID](#group-id)
-- [Create an _ABAP Cloud Project_ or an _ABAP Project_ in ADT](#create-an-abap-cloud-project-or-an-abap-project-in-adt)
-- [Helpful Information](#helpful-information)
-  - Find/Replace
-  - Modern ABAP Syntax
-  - Useful ADT Shortcuts
-- [Summary](#summary)
-
-
-## Group ID
-
-> In this exercise you will define a group ID that you will need in the course of this workshop to uniquely identify your repository artefacts 
-> and separate them from those of other users conducting the same workshop on this system.
->
-> The group ID will be used to replace all occurences of the placeholder **`###`** in the different exercises of this workshop.
-> 
-> ⚠ **Please note:** ⚠    
-> If you've been assigned a group ID by the SAP team, then please skip this section and go directly ahead with the next one to create an _ABAP Cloud Project_ or an _ABAP Project_ in ADT.  
-
-<details>
-  <summary>Click to expand!</summary>
-   
-As the ABAP environment is used by many people, we've defined a naming pattern for each artefact you are going to create to make sure it doesn't conflict with other ones. 
-  
-For this, you'll find the placeholder **`###`** used in object names that must be replaced with the group ID of your choice during the exercises. 
-  
-The group ID can contain **a maximum of 3 characters (numbers and/or letters)** - e.g. `123`, `XY1`, or `ABC`. 
-
-You can check for **already used group IDs** by choosing **Open ABAP Development Object** or pressing **Ctrl+Shift+A**, and searching for e.g. **`zcodejam_*###`**, where **`###`** is your chosen suffix. All artefacts fitting that pattern will be listed.  
-
-We **do not recommend** using group ID **`000`**. Try to add e.g. your initials, followed by a number to verify nobody else is already using this group ID. 
-
-_**No results**_ means this group ID seems to be available. You can note it as your group ID somewhere and use it in the next exercises.
-
-Once you've found an available group ID, choose **Cancel**.
-
-</details>   
 
 ## Create an _ABAP Cloud Project_ or an _ABAP Project_ in ADT
 
