@@ -14,15 +14,7 @@ For this, you'll find the placeholder **`###`** used in object names that must b
 
 ## Create an _ABAP Cloud Project_ in ADT Eclipse
 
-> ⚠ **Please note:** ⚠    
-> If you've already created an *ABAP Cloud Project* or an *ABAP Project* in the ABAP Development Tools for Eclipse (ADT), then skip this section.  
-
-### Create an _ABAP Cloud Project_ in ADT
-
-> Create an _**ABAP Cloud Project**_ in your ADT installation to connect it to the *SAP BTP ABAP Environment* or *SAP S/4HANA Cloud (public edition)* system.
-
-<details>
-  <summary>Click to expand!</summary>
+> Create an _**ABAP Cloud Project**_ in your ADT installation to connect it to the *SAP BTP ABAP Environment* system.
    
 1. Open the **ABAP** perspective if not yet done.
 
@@ -31,9 +23,7 @@ For this, you'll find the placeholder **`###`** used in object names that must b
    - Enter the service instance URL provided by the SAP event team
    - Log on with the user credentials provided to you
 
-</details>
-
-## Helpful Information
+### Helpful Information
 
 > This section contains some helpful information for the exercises: _Find/Replace_ functionality, modern ABAP syntax, and useful ADT shortcuts.
 
@@ -48,15 +38,9 @@ For this it's recommended to make use of the **Find/Replace** feature of the Ecl
 
 Choosing **Replace All** allows you to replace all ocurrences of **`###`** with your group ID.
 
-  
-### Modern ABAP Syntax
-
-The modern, declarative, and expression-oriented ABAP language syntax will be used in the different exercises. It allows developers to write more simple and concise source code using new language features like inline declarations, constructor expressions.
-
 > **Find more information in the ABAP Keyword Documentation**: [ABAP - Programming Language](https://help.sap.com/doc/abapdocu_cp_index_htm/CLOUD/en-US/index.htm?file=abenabap_reference.htm) 
-
-  
-### Useful ADT Shortcuts
+ 
+# Useful ADT Shortcuts
 
 Here are some useful ADT keyboard shortcuts for the ABAP development in Eclipse.
 
@@ -85,9 +69,6 @@ More useful ADT shortcuts can be found on the SAP Help Portal: [Keyboard Shortcu
 
 ### Install Visual Studio Code
 
-<details>
-  <summary>Click to expand!</summary>
-
 1. Open a browser and go to [https://code.visualstudio.com/](https://code.visualstudio.com/).
 
 2. Download the installer for your operating system (Windows, macOS, or Linux).
@@ -98,12 +79,7 @@ More useful ADT shortcuts can be found on the SAP Help Portal: [Keyboard Shortcu
 
    > ℹ️ Ensure you are running a recent stable version. Go to **Help > About** to check your version.
 
-</details>
-
 ### Install the ADT for Visual Studio Code Extension
-
-<details>
-  <summary>Click to expand!</summary>
 
 1. Open **Visual Studio Code**.
 
@@ -118,18 +94,13 @@ More useful ADT shortcuts can be found on the SAP Help Portal: [Keyboard Shortcu
 
 5. Verify the installation by opening the **Command Palette** (**`Ctrl+Shift+P`**) and typing `ABAP`. You should see commands such as `ABAP: New Destination...` and `ABAP: Open Object...`.
 
-</details>
-
 ### Connect Visual Studio Code to Your ABAP System
 
 > Choose the connection type that matches your system:
 > - **HTTP** — SAP BTP ABAP Environment or SAP S/4HANA Cloud, public edition
 > - **RFC** — SAP S/4HANA on-premise or SAP S/4HANA Cloud, private edition (requires SAP Logon configured on your machine)
 
-<details>
-  <summary>Click to expand!</summary>
-
-#### Option A: HTTP destination (Cloud systems)
+#### HTTP destination (Cloud systems)
 
 1. Open the **Command Palette** (**`Ctrl+Shift+P`**).
 
@@ -140,22 +111,6 @@ More useful ADT shortcuts can be found on the SAP Help Portal: [Keyboard Shortcu
 4. Enter the **system URL** of your ABAP Cloud system (provided by the SAP event team).
 
 5. Enter a short **ID** for this destination (e.g., `BTP_DEV`) and press **Enter**.
-
----
-
-#### Option B: RFC destination (On-premise systems)
-
-> ℹ️ **Prerequisite**: Your system must be configured in **SAP Logon** before proceeding.
-
-1. Open the **Command Palette** (**`Ctrl+Shift+P`**).
-
-2. Type `ABAP: New Destination` and select **"ABAP: New Destination..."**.
-
-3. Select **RFC** as the connection type.
-
-4. Select your target system from the SAP Logon list.
-
-5. Enter your **username**, **client number** (e.g., `100`), and **login language** (e.g., `EN`).
 
 ---
 
@@ -171,8 +126,6 @@ More useful ADT shortcuts can be found on the SAP Help Portal: [Keyboard Shortcu
    For **RFC** systems: the connection is established using your SAP Logon credentials.
 
 5. Your system connection appears as a **folder** in the Visual Studio Code Explorer view.
-
-</details>
 
 ### Useful VS Code Shortcuts for ABAP Development
 
