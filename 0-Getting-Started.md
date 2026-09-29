@@ -40,7 +40,7 @@ Choosing **Replace All** allows you to replace all ocurrences of **`###`** with 
 
 > **Find more information in the ABAP Keyword Documentation**: [ABAP - Programming Language](https://help.sap.com/doc/abapdocu_cp_index_htm/CLOUD/en-US/index.htm?file=abenabap_reference.htm) 
  
-# Useful ADT Shortcuts
+### Useful ADT Shortcuts
 
 Here are some useful ADT keyboard shortcuts for the ABAP development in Eclipse.
 
