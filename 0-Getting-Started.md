@@ -12,6 +12,62 @@ For this, you'll find the placeholder **`###`** used in object names that must b
 > Please inform the workshop instructor if you haven't received your login details.
 
 
+## Install Eclipse and ADT
+
+> Skip this section if Eclipse with ADT is already installed on your machine.
+
+### Install Eclipse
+
+<details>
+  <summary>Click to expand!</summary>
+
+1. Go to [https://www.eclipse.org/downloads/packages/](https://www.eclipse.org/downloads/packages/).
+
+2. Download the **Eclipse IDE for Java Developers** package for your operating system (Windows or macOS).
+
+3. Extract the downloaded archive and open the extracted folder.
+
+4. Launch **`eclipse.exe`** (Windows) or **`Eclipse.app`** (macOS).
+
+5. Set your workspace path when prompted and click **Launch**.
+
+6. Close the Welcome tab once Eclipse opens.
+
+   > ℹ️ Java is bundled with Eclipse — no separate Java installation is needed.  
+   > ℹ️ Windows users may need the [Microsoft Visual C++ v14 Redistributable x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) if not already installed.
+
+</details>
+
+### Install the ADT Plugin
+
+<details>
+  <summary>Click to expand!</summary>
+
+1. In Eclipse, go to **Help → Install New Software**.
+
+2. In the **"Work with"** field, enter:
+   ```
+   https://tools.hana.ondemand.com/latest
+   ```
+   and press **Enter**.
+
+3. Select **ABAP Development Tools** from the list and click **Next**.
+
+4. Review the items to be installed and click **Next** again.
+
+5. Accept the license agreement and click **Finish**.
+
+6. Trust all certificates when prompted.
+
+7. **Restart Eclipse** when prompted.
+
+8. After restart, switch to the ABAP perspective:  
+   **Window → Perspective → Open Perspective → Other → ABAP → Open**
+
+   > ℹ️ For more details see the official tutorial: [Install ADT](https://developers.sap.com/tutorials/abap-install-adt.html)
+
+</details>
+
 ## Create an _ABAP Cloud Project_ in ADT Eclipse
 
 > Create an _**ABAP Cloud Project**_ in your ADT installation to connect it to the *SAP BTP ABAP Environment* system.
