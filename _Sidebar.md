@@ -1,3 +1,6 @@
+# Exercises
+- [Getting Started](0-Getting-Started)
+
 # Technical Setup
 - A dedicated ABAP System in an SAP BTP ABAP environment (2608) is prepared for this event. See system access provided on your Welcome sheet. 
 - To logon to the service instance, use your assigned username and password.
