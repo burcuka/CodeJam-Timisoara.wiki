@@ -12,20 +12,14 @@ For this, you'll find the placeholder **`###`** used in object names that must b
 > Please inform the workshop instructor if you haven't received your login details.
 
 
-## Create an _ABAP Cloud Project_ or an _ABAP Project_ in ADT
+## Create an _ABAP Cloud Project_ in ADT Eclipse
 
-> In this step, you will create a connection to the ABAP system in your ADT installation. To do this, you need to create an _**ABAP Project**_ or an _**ABAP Cloud Project**_.
->
-> If you're working on an SAP S/4HANA, on-prem or private cloud edition, you must create an _**ABAP Project**_ in ADT. Otherwise, create an _**ABAP Cloud Project**_ if you're working on an *SAP BTP ABAP Environment system* or an *SAP S/4HANA Cloud, public edition, system*.
->
 > ⚠ **Please note:** ⚠    
 > If you've already created an *ABAP Cloud Project* or an *ABAP Project* in the ABAP Development Tools for Eclipse (ADT), then skip this section.  
 
 ### Create an _ABAP Cloud Project_ in ADT
 
 > Create an _**ABAP Cloud Project**_ in your ADT installation to connect it to the *SAP BTP ABAP Environment* or *SAP S/4HANA Cloud (public edition)* system.
->
-> ⚠️ Skip this step if you're working on _SAP S/4HANA system, on-prem or private cloud edition_, including CAL instances. 
 
 <details>
   <summary>Click to expand!</summary>
@@ -36,23 +30,6 @@ For this, you'll find the placeholder **`###`** used in object names that must b
    - Select **SAP BTP ABAP Environment** or **SAP S/4HANA Cloud, public edition**
    - Enter the service instance URL provided by the SAP event team
    - Log on with the user credentials provided to you
-
-</details>
-
-### Create an _ABAP Project_ in ADT
-
-> Create an _**ABAP Project**_ in your ADT installation to connect it to the *SAP S/4HANA system, on-prem or private cloud edition* system, including CAL Instances.
->
-> ⚠️ Skip this step if you're working on _SAP BTP ABAP Environment_ or _SAP S/4HANA Cloud, public edition_.
-
-<details>
-  <summary>Click to expand!</summary>
-   
-1. Open the **ABAP** perspective if not yet done.
-
-2. Now create the _**ABAP Project**_ by going to **File → New → ABAP Project** and following the wizard.
-  
-   Enter the system information (SID, System IP, and Instance number) provided to you by the SAP event team.
 
 </details>
 
