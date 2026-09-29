@@ -1,5 +1,11 @@
 # Exercises
-- [Getting Started](0-Getting-Started)
+- [0 - Getting Started](0-Getting-Started)
+- [1 - RAP100 Build Fiori Apps](1-RAP100-Build-Fiori-Apps)
+- [2 - RAP BOs based on CDS Table Entities](2-RAP-BOs-based-on-CDS-Table-Entities)
+- [3 - VS Code ADT Basics](3-VS-Code---ADT-Basics-—-Creating,-Activating,-and-Running-ABAP-Objects)
+- [4 - Configure a Custom Copilot Agent](4-Configure-a-Custom-Copilot-Agent)
+- [5 - Collaborative Draft](5-Collaborative-Draft)
+- [6 - Draft Scope](6-Draft-Scope)
 
 # Technical Setup
 - A dedicated ABAP System in an SAP BTP ABAP environment (2608) is prepared for this event. See system access provided on your Welcome sheet. 
